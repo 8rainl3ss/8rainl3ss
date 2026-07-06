@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# This is me!
+I'm currently working on **Learning**. By creating write-ups and by learning some languages. I'm trying to eventually break into the world of cybersecurity so if you happen to follow along, you'll witness history.
+I'm looking at learning Python and/or C++ while also learning how to properly pentest.
